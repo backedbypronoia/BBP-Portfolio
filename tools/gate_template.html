@@ -65,7 +65,7 @@ footer a{color:#fff}details{margin-top:52px;color:#E5DAF7}summary{cursor:pointer
 <body>
 <div class="page"><div class="wrap">
   <nav><div class="lg"><i>&#10022;</i> BACKED BY PRONOIA</div>
-    <form id="f"><div class="pw"><label for="pw">Paid subscriber?</label><input id="pw" type="password" placeholder="Your access code" autocomplete="off" aria-label="Access code"><button type="submit">Open</button></div><small id="msg">Your access code is in the latest paid post.</small></form></nav>
+    <form id="f"><div class="pw"><label for="pw">Paid subscriber?</label><input id="pw" type="password" placeholder="Your access code" autocomplete="off" aria-label="Access code"><button type="submit">Open</button></div><small id="msg">December code: at the end of the <a href="https://backedbypronoia.substack.com/p/12-stocks-with-big-potential-the-000" style="color:#fff" rel="noopener">Dec 3 paid post</a>.</small></form></nav>
   <div class="hero">
     <div><h1>The market is leaving clues.<br><em>I publish the names.</em></h1>
       <p class="sub">Insiders buying their own stock. Debt nobody adds up. The companies that win from the panic. I read the filings and send you the list.</p>
@@ -123,7 +123,7 @@ document.getElementById('f').addEventListener('submit', async e => {
   const msg = document.getElementById('msg'), v = document.getElementById('pw').value.trim();
   msg.className = ''; msg.textContent = 'Checking...';
   let raw = await unwrap(v); if (!raw) raw = await unwrap(v.toUpperCase());
-  if (!raw) { msg.className = 'bad'; msg.textContent = 'Wrong code. Your access code is in the latest paid post.'; return; }
+  if (!raw) { msg.className = 'bad'; msg.textContent = 'Wrong code. The December code is in the Dec 3 paid post.'; return; }
   await openWith(raw);
 });
 </script>
