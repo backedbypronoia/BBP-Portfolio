@@ -3,75 +3,94 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="robots" content="noindex,nofollow">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
-<title>BBP Portfolio</title>
-<meta name="description" content="The BBP Portfolio: 11 positions, each with a thesis and an exit, live against the S&amp;P 500. Paid subscribers only. Not financial advice.">
-<meta property="og:type" content="website"><meta property="og:url" content="https://backedbypronoia.xyz/"><meta property="og:title" content="BBP Portfolio · Backed by Pronoia">
-<meta property="og:description" content="11 positions, each with a thesis and an exit, live against the S&amp;P 500. Paid subscribers only.">
-<meta property="og:image" content="https://backedbypronoia.xyz/og2.jpg"><meta property="og:image:width" content="1672"><meta property="og:image:height" content="941">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://backedbypronoia.xyz/og2.jpg">
+<title>Backed by Pronoia: AI stock lists from the filings</title>
+<meta name="description" content="Insider buying, hidden debt, the companies behind the panic. I read the filings and publish the names. Not financial advice.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://backedbypronoia.xyz/"><meta property="og:title" content="The market is leaving clues. I publish the names.">
+<meta property="og:description" content="Stock lists in AI, chips and energy, straight from the filings. Every list is scored.">
+<meta property="og:image" content="https://backedbypronoia.xyz/og3.jpg"><meta property="og:image:width" content="1600"><meta property="og:image:height" content="840">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://backedbypronoia.xyz/og3.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%233E1880'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='%23D4A93C'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@900&display=swap">
 <style>
-:root{--cream:#F1E3C2;--gold:#D4A93C;--ink:#17121F}
-*{box-sizing:border-box}
-html,body{height:100%;margin:0}
-body{background:#2A0F57;color:var(--cream);font:14px Tahoma,"Segoe UI",Verdana,sans-serif}
-.login{position:fixed;inset:0;display:grid;grid-template-rows:56px 1fr 56px;overflow:auto}
-.band{background:linear-gradient(180deg,#1A0840,#2A0F57);border-bottom:2px solid var(--gold)}
-.band.b{border-bottom:0;border-top:2px solid #6E44B8;display:flex;align-items:center;justify-content:space-between;padding:0 24px;font-size:11px;color:#CDBDEB}
-.mid{display:grid;grid-template-columns:minmax(0,1.25fr) 2px minmax(0,1fr);align-items:center;gap:40px;padding:28px 24px;background:radial-gradient(ellipse at 30% 40%,#6A3AC0,#3E1880 60%,#2A0F57)}
-.left{justify-self:end;text-align:right}
-.mark{display:inline-flex;align-items:center;gap:12px;background:#4A1E8E;border:1px solid #6E44B8;border-radius:6px;padding:8px 20px 10px;box-shadow:0 10px 40px rgba(0,0,0,.5);margin-bottom:14px}
-.mark span{font:900 clamp(24px,3.4vw,40px)/1 "Playfair Display",Georgia,serif;color:var(--cream);white-space:nowrap}
-.mark .sp{color:var(--gold);font-size:clamp(20px,2.8vw,32px)}
-.left p{margin:0;font-size:15px;color:#E5DAF7}
-.divider{height:60%;background:linear-gradient(180deg,transparent,#B9A2E6,transparent)}
-form{display:flex;align-items:center;gap:16px;padding:12px 16px;border-radius:8px;background:linear-gradient(90deg,rgba(255,255,255,.12),rgba(255,255,255,0));max-width:420px}
-.avatar{width:64px;height:64px;flex:none;border:3px solid #fff;border-radius:6px;background:linear-gradient(135deg,#4A9268,#215239);display:grid;place-items:center;color:var(--gold);font-size:34px}
-b.who{display:block;font:bold 20px "Trebuchet MS",Tahoma,sans-serif;color:#fff;margin-bottom:6px}
-.pw{display:flex;gap:6px}
-input{width:170px;max-width:100%;padding:4px 6px;border:1px solid #2A0F57;border-radius:3px;font:13px Tahoma,sans-serif;color:var(--ink)}
-@media (max-width:640px),(pointer:coarse){input{font-size:16px;padding:6px 8px;width:190px}button{width:36px;height:34px}}
-button{width:28px;height:26px;border:1px solid #fff;border-radius:4px;background:linear-gradient(180deg,#63C163,#2D6B4A);color:#fff;font-weight:bold;cursor:pointer}
-small{display:block;margin-top:6px;color:#CDBDEB}
-small.bad{color:#FFB4A8}
-.prev{position:relative;display:block;margin-top:18px;width:min(620px,100%);margin-left:auto;border-radius:10px;overflow:hidden;border:2px solid rgba(212,169,60,.7);box-shadow:0 18px 50px rgba(0,0,0,.55);text-decoration:none}
-.prev img{display:block;width:100%;height:auto}
-.prev .tag{position:absolute;right:12px;bottom:40px;background:#B8321F;color:#fff;font:bold 11px Tahoma,sans-serif;letter-spacing:1px;padding:4px 9px;border-radius:10px}
-.right{display:flex;flex-direction:column;gap:18px;max-width:420px}
-.cta{padding:16px 18px;border-radius:10px;background:rgba(26,8,64,.55);border:1px solid rgba(212,169,60,.6)}
-.cta b{display:block;font:900 22px "Playfair Display",Georgia,serif;color:#fff;margin-bottom:4px}
-.cta span{display:block;color:#E5DAF7;font-size:13px;line-height:1.5}
-.cta ul{margin:10px 0 14px;padding:0;list-style:none;color:#E5DAF7;font-size:13px;line-height:1.7}
-.cta li::before{content:"\2726  ";color:var(--gold)}
-.cta a{display:inline-block;background:linear-gradient(180deg,#E9C25A,#C9982A);color:#1A0840;font:bold 14px Tahoma,sans-serif;padding:10px 18px;border-radius:6px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.35)}
-.cta a:hover{filter:brightness(1.08)}
-@media (max-width:900px){.mid{grid-template-columns:minmax(0,1fr);gap:24px;align-content:start}.left{justify-self:start;text-align:left}.divider{display:none}.prev{margin-left:0}.right{order:-1}}
+:root{--cream:#F1E3C2;--gold:#E5B844;--ink:#17121F;--soft:#E5DAF7;--mute:#6B6078}
+*{box-sizing:border-box;margin:0}
+body{font:16px/1.5 Inter,"Segoe UI",sans-serif;color:var(--ink);background:#250B50;min-height:100vh}
+.page{background:radial-gradient(1200px 760px at 72% -6%,#7443CF,#43198E 50%,#250B50);min-height:100vh}
+.wrap{max-width:1180px;margin:0 auto;padding:26px 28px 36px}
+nav{display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
+.lg{font:900 25px/1.3 "Playfair Display",Georgia,serif;color:var(--cream);white-space:nowrap;padding-top:4px}.lg i{color:var(--gold);font-style:normal}
+form{text-align:right}.pw{display:flex;gap:8px;align-items:center;justify-content:flex-end}
+.pw label{font-size:14px;color:#DCCFF5;margin-right:4px}
+.pw input{width:168px;height:42px;padding:0 13px;border:1px solid #9D7BE0;border-radius:9px;background:rgba(255,255,255,.1);color:#fff;font:16px Inter,sans-serif}.pw input::placeholder{color:#CDBDEB}
+.pw button{height:42px;padding:0 15px;border:0;border-radius:9px;background:#fff;color:#3E1880;font:700 15px Inter,sans-serif;cursor:pointer}
+form small{display:block;margin-top:6px;font-size:12.5px;color:#C4B1EA}form small.bad{color:#FFC2B6}
+.pw input:focus-visible,.pw button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.14fr);gap:46px;align-items:start;margin-top:34px}
+.hero>div:first-child{padding-top:44px}
+h1{font:900 57px/1.05 "Playfair Display",Georgia,serif;color:#FFF8E8;letter-spacing:-.5px}h1 em{color:#E9C25A;font-style:normal}
+.sub{color:var(--soft);font-size:19px;margin:20px 0 26px;max-width:470px}
+.btn{display:inline-block;background:var(--gold);color:#23093F;font-weight:700;font-size:17px;border-radius:11px;padding:15px 26px;text-decoration:none;box-shadow:0 12px 30px rgba(10,0,40,.35)}.btn:hover{filter:brightness(1.06)}
+.fine{color:#C4B1EA;font-size:13.5px;margin-top:12px}
+.k{display:flex;gap:34px;margin-top:34px;color:#DCCFF5;font-size:14.5px;line-height:1.4}.k b{display:block;font:900 38px/1.25 "Playfair Display",Georgia,serif;color:#fff;font-variant-numeric:lining-nums}
+.w{background:#F6F1E6;border:3px solid #2F1069;border-top:0;border-radius:10px 10px 4px 4px;box-shadow:0 22px 60px rgba(10,0,30,.5);overflow:hidden}
+.tb{display:flex;align-items:center;gap:8px;height:38px;padding:0 13px;background:linear-gradient(#8F63E0,#5A2CBA 45%,#4A1EA6);color:#fff;font-weight:700;font-size:15px}.tb u{margin-left:auto;text-decoration:none;font-size:12.5px;font-weight:600;color:#EADFFC}
+table{width:100%;border-collapse:collapse;background:#fff}
+th{text-align:left;font-size:12.5px;color:var(--mute);font-weight:600;padding:9px 13px;background:#EFE8F9}
+td{padding:8px 13px;border-top:1px solid #EEE7DA;vertical-align:middle}
+td.d{color:var(--mute);font-size:13px;white-space:nowrap;width:68px}td.n{font-weight:600;font-size:14.5px;line-height:1.3}td.n a{color:inherit;text-decoration:none}td.n a:hover{text-decoration:underline;color:#5527A3}
+td small{display:block;color:var(--mute);font-weight:400;font-size:12.5px;margin-top:1px}
+.r{text-align:right!important;white-space:nowrap}td.r{font-weight:800;font-size:18.5px;font-variant-numeric:tabular-nums}.up{color:#167A45}.dn{color:#B8321F}td.m{color:#7A7088;font-size:14.5px;font-weight:600}
+.ft{padding:9px 13px;font-size:12.5px;color:var(--mute);border-top:1px solid #DDD3BE}
+.sec{display:grid;grid-template-columns:minmax(0,1.14fr) minmax(0,1fr);gap:46px;align-items:center;margin-top:64px}
+h2{font:900 38px/1.12 "Playfair Display",Georgia,serif;color:#FFF8E8}
+.sec ul{list-style:none;padding:0;margin:18px 0 26px;color:var(--soft);font-size:17px}.sec li{padding-left:26px;position:relative;margin:7px 0}.sec li::before{content:"\2726";position:absolute;left:0;color:var(--gold)}
+.pv{aspect-ratio:16/10;overflow:hidden}.pv img{display:block;width:100%;height:auto}
+footer{margin-top:54px;padding-top:18px;border-top:1px solid rgba(255,255,255,.16);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:#C4B1EA}
+@media (max-width:860px){.wrap{padding:18px 16px 28px}nav{flex-direction:column;gap:12px}.lg{font-size:21px;padding:0}form{width:100%;text-align:left}.pw{justify-content:stretch}.pw label{display:none}.pw input{flex:1;width:auto;min-width:0}
+.hero,.sec{grid-template-columns:minmax(0,1fr);gap:28px}.hero{margin-top:26px}.hero>div:first-child{padding-top:0}.sec{margin-top:40px}h1{font-size:41px}h2{font-size:31px}.sub{font-size:17px;margin:14px 0 20px}.k{gap:24px;font-size:13.5px;margin-top:24px}.k b{font-size:31px}
+.btn{display:block;text-align:center}.fine{text-align:center}td,th{padding:9px 11px}td.d,th.d{display:none}td.r{font-size:17px}td.m{font-size:13.5px}td.n{font-size:14px}}
+h1{font-size:54px}h1,h2{font-variant-numeric:lining-nums}
+.q{display:flex;gap:16px;align-items:center;margin-top:32px;color:#DCCFF5;font-size:14.5px;line-height:1.45}.q b{font:900 46px/1 "Playfair Display",Georgia,serif;color:#fff;font-variant-numeric:lining-nums}.q i{color:#FFF8E8}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:#EEE7DA;gap:1px}.t{background:#fff;padding:24px 14px 22px;text-align:center}.t b{display:block;font-size:43px;font-weight:800;line-height:1.1;color:#167A45;letter-spacing:-1px}.t strong{display:block;font-size:18px;margin-top:6px}.t small{display:block;color:var(--mute);font-size:13px;margin-top:2px}
+.ft a{color:#5527A3;font-weight:600}
+.lists{margin-top:66px}.lists h2{margin-bottom:24px}
+.bar{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1.5fr) 128px;gap:22px;align-items:center;padding:14px 18px;background:#fff;border-top:1px solid #EEE7DA;color:inherit;text-decoration:none}.bar:hover{background:#FBF8FF}
+.bn{font-weight:600;font-size:16px;line-height:1.3}.bn small,.bv small{display:block;font-weight:400;color:var(--mute);font-size:13px;margin-top:1px}.bt i,.bt em{display:block;border-radius:0 4px 4px 0}.bt i{height:18px;background:#1F7A4A}.bt em{height:8px;background:#B9AED0;margin-top:3px}.bv{text-align:right}.bv b{font-size:23px;font-weight:800;color:#167A45;font-variant-numeric:tabular-nums}
+footer a{color:#fff}details{margin-top:52px;color:#E5DAF7}summary{cursor:pointer;font-weight:600;font-size:16px;padding:6px 0}summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}details .w{margin-top:14px;max-width:760px;color:var(--ink)}
+@media (max-width:860px){h1{font-size:38px}.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.t{padding:17px 8px 15px}.t b{font-size:35px}.t strong{font-size:16px}.lists{margin-top:42px}.bar{grid-template-columns:minmax(0,1fr) auto;gap:8px 12px;padding:13px 14px}.bt{grid-column:1/-1;grid-row:2}.bn{font-size:15px}.bv b{font-size:20px}}
 </style>
 </head>
 <body>
-<div class="login">
-  <div class="band"></div>
-  <div class="mid">
-    <div class="left"><div class="mark"><span class="sp">&#10022;</span><span>BACKED BY PRONOIA</span></div><p>11 stocks. Every trade, every loss, live against the S&amp;P 500.</p><a class="prev" href="https://backedbypronoia.substack.com/subscribe" target="_blank" rel="noopener"><span class="tag">&#9679; LIVE</span><img src="preview.jpg" alt="Preview of the BBP Portfolio app, names and numbers blurred" width="1200" height="750"></a></div>
-    <div class="divider"></div>
-    <div class="right"><form id="f">
-      <div class="avatar">&#10022;</div>
-      <div><b class="who">Paid subscriber</b>
-        <div class="pw"><input id="pw" type="password" placeholder="Your access code" autocomplete="off" aria-label="Access code"><button type="submit" aria-label="Sign in">&rarr;</button></div>
-        <small id="msg">Your access code is in the latest paid post.</small>
-      </div>
-    </form>
-    <div class="cta"><b>No access code yet?</b><span>The code comes with a paid subscription to Backed by Pronoia.</span>
-      <ul><li>The full portfolio: every name, weight and entry</li><li>Every trade, with the reason to buy and to sell</li><li>A Sunday update, plus the deep dives</li></ul>
-      <a href="https://backedbypronoia.substack.com/subscribe" target="_blank" rel="noopener">Get the access code &rarr;</a></div></div>
+<div class="page"><div class="wrap">
+  <nav><div class="lg"><i>&#10022;</i> BACKED BY PRONOIA</div>
+    <form id="f"><div class="pw"><label for="pw">Paid subscriber?</label><input id="pw" type="password" placeholder="Your access code" autocomplete="off" aria-label="Access code"><button type="submit">Open</button></div><small id="msg">Your access code is in the latest paid post.</small></form></nav>
+  <div class="hero">
+    <div><h1>The market is leaving clues.<br><em>I publish the names.</em></h1>
+      <p class="sub">Insiders buying their own stock. Debt nobody adds up. The companies that win from the panic. I read the filings and send you the list.</p>
+      <a class="btn" href="https://backedbypronoia.substack.com/subscribe?utm_source=bbpweb" rel="noopener">Get the next list, free</a>
+      <p class="fine">One full article free every week. Unsubscribe anytime.</p>
+      <div class="q"><b>51</b><span>newsletters recommend Backed by Pronoia<br><i>&ldquo;Original and sharp insights&rdquo;</i>, Street Alpha</span></div></div>
+    <div class="w"><div class="tb">&#10022; on_the_list_first.exe<u>Close of __ASOF__, 2026</u></div>
+      <div class="tiles">__BEST__</div>
+      <div class="ft">Six of the best performers from my lists, since the day I published them. <a href="#score">See how every list is doing</a></div></div>
   </div>
-  <div class="band b"><span>&#10022; BBP Portfolio, members only</span><span>Not financial advice. For information only. Do your own research. <small style="display:inline;opacity:.6;margin-left:8px">build __BUILD__</small></span></div>
-</div>
+  <div class="lists"><h2>4 of my last 5 lists are beating the S&amp;P 500</h2>
+    <div class="w"><div class="tb">&#10022; lists.exe<u>Average since published</u></div>__BARS__</div></div>
+  <div class="sec">
+    <div class="w"><div class="tb">&#10022; BBP Portfolio<u>Members only</u></div><div class="pv"><img src="preview.jpg" alt="Preview of the BBP Portfolio app with names and numbers blurred" width="1400" height="875" loading="lazy"></div></div>
+    <div><h2>Behind the lists, a portfolio</h2>
+      <ul><li>11 stocks: every name, weight and entry price</li><li>Every trade, with what would make me sell written down first</li><li>A note every Sunday, good week or bad</li></ul>
+      <a class="btn" href="https://backedbypronoia.substack.com/subscribe?utm_source=bbpweb" rel="noopener">Get the access code</a></div>
+  </div>
+  <details id="score"><summary>Full score: every buy list since October</summary>
+    <div class="w"><table><thead><tr><th class="d">Date</th><th>List</th><th class="r">Average</th><th class="r">S&amp;P 500</th></tr></thead><tbody>__ROWS__</tbody></table>
+      <div class="ft">From the close on the day each one was published. Equal weights, no dividends. Past results don't predict future ones.</div></div></details>
+  <footer><span>&#10022; Backed by Pronoia &nbsp; <a href="https://backedbypronoia.substack.com/?utm_source=bbpweb" rel="noopener">Substack</a> &nbsp; <a href="https://x.com/Pronoiacapital" rel="noopener">X @Pronoiacapital</a></span><span>Not financial advice. For information only. Do your own research. <span style="opacity:.6;margin-left:8px">build __BUILD__</span></span></footer>
+</div></div>
 <script>
+function openScore(){ if (location.hash === '#score') { const d = document.getElementById('score'); d.open = true; d.scrollIntoView({block: 'start'}); } } addEventListener('hashchange', openScore); openScore(); document.querySelector('a[href="#score"]').addEventListener('click', () => { document.getElementById('score').open = true; });
 // Encrypted payload: AES-256-GCM. The page key is wrapped once per access code (PBKDF2-SHA256).
 const PAYLOAD = __PAYLOAD__;
 const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
